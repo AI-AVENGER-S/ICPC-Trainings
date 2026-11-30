@@ -12,6 +12,7 @@
 #include <iomanip>
 #include <cassert>
 #include <cstring>
+#include <ranges>
 
 #define all(x) x.begin(), x.end()
 
